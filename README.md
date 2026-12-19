@@ -1,98 +1,47 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F766E,100:14B8A6&height=200&section=header&text=Tharik%20Musthak&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Freelance%20Full-Stack%20Developer%20%7C%20Web%20Solutions%20Builder&descAlignY=56&descSize=18" alt="Tharik Musthak profile header" />
+# Tharik Musthak
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1000&color=0F766E&center=true&vCenter=true&width=720&lines=React+%7C+Node.js+%7C+PHP+%7C+Laravel;Freelance+Full-Stack+Web+Developer;Building+clean+and+scalable+web+solutions" alt="Typing introduction" />
+**Freelance full-stack developer · Exploring DevOps and infrastructure as code**
 
-<br />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1800&color=14B8A6&center=true&vCenter=true&width=520&lines=%24+terraform+plan;%24+terraform+apply;%24+docker+ps" alt="Terraform and Docker commands for provisioning a local web server" />
 
-![Freelance](https://img.shields.io/badge/Available_for-Freelance-0F766E?style=for-the-badge&logo=freelancer&logoColor=white)
-[![GitHub](https://img.shields.io/badge/GitHub-TharikMusthak-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/TharikMusthak)
-![Profile Views](https://komarev.com/ghpvc/?username=TharikMusthak&style=for-the-badge&color=14B8A6)
-
-</div>
-
-## 👨‍💻 About Me
-
-I am a **Freelance Full-Stack Developer** focused on building useful, maintainable, and visually clean web products. I enjoy turning ideas and client requirements into websites, CMS platforms, admin dashboards, APIs, and workflow-driven applications.
-
-- 🔭 Building client-ready websites, e-commerce admin panels, and custom CMS solutions
-- ⚙️ Developing backends with **Node.js, Express, PHP, and Laravel**
-- 🎨 Creating responsive frontends with **React, Vite, JavaScript, HTML, and CSS**
-- 🗄️ Designing and working with **MySQL** databases and REST APIs
-- 🌱 Exploring AWS, application scalability, digital marketing, and modern 3D web experiences
-- 🤝 Available for freelance projects and developer collaborations
-
-<h2 align="center">🛠️ Tech Stack</h2>
-
-<div align="center">
-
-<h3>Frontend</h3>
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,vite" alt="Frontend technologies" />
-</p>
-
-<h3>Backend &amp; Database</h3>
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel,mysql" alt="Backend and database technologies" />
-</p>
-
-<h3>Tools &amp; Platforms</h3>
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,aws" alt="Development tools and platforms" />
-</p>
+[![Public repositories](https://img.shields.io/github/user-repo-count/TharikMusthak?label=Public%20repos&color=0F766E)](https://github.com/TharikMusthak?tab=repositories)
+[![Followers](https://img.shields.io/github/followers/TharikMusthak?label=Followers&color=0F766E)](https://github.com/TharikMusthak?tab=followers)
+![Profile views](https://komarev.com/ghpvc/?username=TharikMusthak&color=0F766E&label=Profile+views)
 
 </div>
 
-## 🚀 What I Build
+I build storefronts, admin dashboards and custom content management systems for clients. I’m also learning how to make deployments repeatable, starting with a local Nginx server I can recreate from a Terraform configuration.
 
-- Freelance websites and custom web applications
-- CMS and admin dashboard applications
-- REST API integrations and authentication systems
-- PHP and Laravel web applications
-- React and Node.js full-stack applications
-- Responsive interfaces and interactive 3D web experiences
+## Featured projects
 
-## 📌 Featured Projects
+### [Zero-Click Infrastructure](https://github.com/TharikMusthak/zero-click-infrastructure)
 
-<div align="center">
+Terraform uses the Docker provider to pull `nginx:alpine` and start a web server on Linux. The whole setup runs locally, so I can test infrastructure changes without a cloud account.
 
-<a href="https://hinttechnologies.com">
-  <img width="48%" src="./assets/full-stack-website.svg" alt="Full-Stack Website project" />
-</a>
-<a href="https://it-3-d-website.vercel.app/">
-  <img width="48%" src="./assets/it3d-website.svg" alt="IT3D live Vercel website" />
-</a>
+[View the Terraform configuration](https://github.com/TharikMusthak/zero-click-infrastructure/blob/main/main.tf)
 
-<br />
+### [SNA E-commerce](https://github.com/TharikMusthak/SNA-Ecommerce)
 
-<a href="https://github.com/TharikMusthak/Bike_Service_Application_Tharik">
-  <img width="48%" src="./assets/bike-service.svg" alt="Bike Service Application project" />
-</a>
+Customers shop through a React storefront. Staff manage the store in a separate React dashboard. Both apps share an Express API backed by MySQL.
 
-</div>
+[Storefront](https://github.com/TharikMusthak/SNA-Ecommerce/tree/main/frontend) · [Admin dashboard](https://github.com/TharikMusthak/SNA-Ecommerce/tree/main/admin) · [API and tests](https://github.com/TharikMusthak/SNA-Ecommerce/tree/main/backend)
 
-## ⚡ Developer Snapshot
+## Tools I use
 
-<div align="center">
+![Terraform, Docker, Nginx, Linux and Git](https://skillicons.dev/icons?i=terraform,docker,nginx,linux,git)
 
-<img width="100%" src="./assets/developer-snapshot.svg" alt="Tharik Musthak developer snapshot" />
+| Area | Technologies |
+| --- | --- |
+| Infrastructure | Terraform, Docker, Nginx, Linux, Git |
+| Frontend | React, Vite, JavaScript, HTML, CSS |
+| Backend | Node.js, Express, PHP, Laravel, MySQL |
+| Currently exploring | AWS and automated deployments |
 
-<br />
+## Freelance work
 
-[![Explore Repositories](https://img.shields.io/badge/Explore_My_Repositories-0F766E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/TharikMusthak?tab=repositories)
+I’m available for web development projects and collaborations. Here are two live examples of my work.
 
-</div>
-
-## 🤝 Let's Connect
-
-- 💼 Available for freelance website and web application projects
-- 💬 Ask me about **React, Node.js, PHP, Laravel, MySQL, CMS platforms, REST APIs, and modern web development**
-
-<div align="center">
-
-### Clean code. Useful products. Better digital experiences.
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:14B8A6,100:0F766E&height=110&section=footer" alt="Profile footer" />
-
-</div>
+<a href="https://hinttechnologies.com"><img width="48%" src="./assets/full-stack-website.svg" alt="Visit Hint Technologies" /></a>
+<a href="https://it-3-d-website.vercel.app/"><img width="48%" src="./assets/it3d-website.svg" alt="Explore the interactive 3D website" /></a>
