@@ -2,9 +2,9 @@
 
 # Tharik Musthak
 
-**Freelance full-stack developer · Exploring DevOps and infrastructure as code**
+**DevOps + Software Engineer**
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1800&color=14B8A6&center=true&vCenter=true&width=520&lines=%24+terraform+plan;%24+terraform+apply;%24+docker+ps" alt="Terraform and Docker commands for provisioning a local web server" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1800&color=14B8A6&center=true&vCenter=true&width=520&lines=%24+npm+test;%24+npm+run+build;%24+terraform+plan;%24+terraform+apply;%24+docker+ps" alt="Testing and building software, then provisioning infrastructure" />
 
 [![Public repositories](https://img.shields.io/github/user-repo-count/TharikMusthak?label=Public%20repos&color=0F766E)](https://github.com/TharikMusthak?tab=repositories)
 [![Followers](https://img.shields.io/github/followers/TharikMusthak?label=Followers&color=0F766E)](https://github.com/TharikMusthak?tab=followers)
@@ -12,17 +12,17 @@
 
 </div>
 
-I build storefronts, admin dashboards and custom content management systems for clients. I’m also learning how to make deployments repeatable, starting with a local Nginx server I can recreate from a Terraform configuration.
+I build web applications and automate infrastructure setup. My software work spans React storefronts, Express APIs and MySQL databases. On the DevOps side, I use Terraform and Docker to create repeatable environments on Linux.
 
 ## Featured projects
 
-### [Zero-Click Infrastructure](https://github.com/TharikMusthak/zero-click-infrastructure)
+### DevOps · [Zero-Click Infrastructure](https://github.com/TharikMusthak/zero-click-infrastructure)
 
 Terraform uses the Docker provider to pull `nginx:alpine` and start a web server on Linux. The whole setup runs locally, so I can test infrastructure changes without a cloud account.
 
 [View the Terraform configuration](https://github.com/TharikMusthak/zero-click-infrastructure/blob/main/main.tf)
 
-### [SNA E-commerce](https://github.com/TharikMusthak/SNA-Ecommerce)
+### Software engineering · [SNA E-commerce](https://github.com/TharikMusthak/SNA-Ecommerce)
 
 Customers shop through a React storefront. Staff manage the store in a separate React dashboard. Both apps share an Express API backed by MySQL.
 
@@ -30,7 +30,7 @@ Customers shop through a React storefront. Staff manage the store in a separate 
 
 ## Tools I use
 
-![Terraform, Docker, Nginx, Linux and Git](https://skillicons.dev/icons?i=terraform,docker,nginx,linux,git)
+![Terraform, Docker, Nginx, Linux, Git, React, Node.js and MySQL](https://skillicons.dev/icons?i=terraform,docker,nginx,linux,git,react,nodejs,mysql)
 
 | Area | Technologies |
 | --- | --- |
